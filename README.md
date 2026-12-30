@@ -1,35 +1,39 @@
-# Noah Schmidt | Creative Developer
+# Noah Schmidt
 
-### *Merging software engineering with design.*
+I make games, AR and graphics, and I care as much about how they look as how they run.<br>
+Computer Games Technology student at [FH Wedel](https://www.fh-wedel.de/), living in Hamburg.
 
-I’m a **Computer Games Technology** student at [FH Wedel](https://www.fh-wedel.de/). My focus lies at the intersection of **Computer Vision**, **Technical Art**, and **Human-Computer Interaction**.
+[noahschmidt.dev](https://noahschmidt.dev) &nbsp;/&nbsp; [LinkedIn](https://www.linkedin.com/in/schmidtenoah)
 
----
+<br>
 
-### The Toolkit
+### Work
 
-#### **Core Systems & Graphics**
-![C++](https://img.shields.io/badge/C++-%2300599C.svg?style=flat-square&logo=cplusplus&logoColor=white)
-![C](https://img.shields.io/badge/C-%2300599C.svg?style=flat-square&logo=c&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-%23239120.svg?style=flat-square&logo=csharp&logoColor=white)
-![Java](https://img.shields.io/badge/Java-%23ED8B00.svg?style=flat-square&logo=openjdk&logoColor=white)
-![OpenGL](https://img.shields.io/badge/OpenGL-%235586A4.svg?style=flat-square&logo=opengl&logoColor=white)
+**Mummy Escape** &nbsp; <sub>2026, Unity HDRP, C#</sub><br>
+A puzzle game set inside a pyramid. Stay in the light, because the dark will kill you.<br>
+Made in one semester by a team of three. I was the producer and built the lighting mechanics.
 
-#### **Engine & Immersive Tech**
-![Unity](https://img.shields.io/badge/Unity-%23000000.svg?style=flat-square&logo=unity&logoColor=white)
-![AR](https://img.shields.io/badge/AR%20%2F%20ARKit-black?style=flat-square)
+**Cointrail** &nbsp; <sub>2026, Unity, AR Foundation, Immersal</sub><br>
+Follow a trail of coins through your phone camera to any room on campus.<br>
+I lead a team of four. Routes run on a node graph with A*.
 
-#### **Design & Visual Identity**
-![Blender](https://img.shields.io/badge/Blender-%23F5792A.svg?style=flat-square&logo=blender&logoColor=white)
-![Aseprite](https://img.shields.io/badge/Aseprite-FFFFFF?style=flat-square&logo=Aseprite&logoColor=#7D929E)
-![Adobe Illustrator](https://img.shields.io/badge/Illustrator-%23FF9A00.svg?style=flat-square&logo=adobe%20illustrator&logoColor=white)
-![Adobe Photoshop](https://img.shields.io/badge/Photoshop-%2331A8FF.svg?style=flat-square&logo=adobe%20photoshop&logoColor=white)
+**[Level Design](https://github.com/schmidtenoah/level-design)** &nbsp; <sub>Unity</sub><br>
+Three levels about guiding players without telling them where to go.
 
----
+<br>
 
-### Current Focus
-*   **App Development:** Diving into the development of desktop and mobile apps - currently working on two projects.
-*   **Portfolio Building:** Curating my work and more about me inside a portfolio website.
+### Now
 
-### Connect with me
-> [**LinkedIn**](https://www.linkedin.com/in/schmidtenoah) · [**Portfolio Website**](https://noahschmidt.dev)
+Building small games and face filters in Lens Studio. The current one is *Across the Lava*.<br>
+Currently rebuilding my portfolio as a 3D gallery you can walk through.
+
+<br>
+
+### Tools
+
+| | |
+| :-- | :-- |
+| **Code** | C, C++, C#, Java, TypeScript, GLSL |
+| **Real time** | Unity, OpenGL, AR Foundation, Lens Studio, Three.js |
+| **Vision** | OpenCV |
+| **Design** | Blender, Figma, Photoshop, Illustrator, Aseprite |
