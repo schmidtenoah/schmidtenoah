@@ -24,7 +24,7 @@ Three levels about guiding players without telling them where to go.
 
 ### Now
 
-Building small games and face filters in Lens Studio. The current one is *Across the Lava*.<br>
+Building small games and face filters in Lens Studio. The current one is **[Across the Lava](https://www.snapchat.com/lens/c2b2ff2b5f6b4762948d7f16c577e98c?utm=qr)**.<br>
 Currently rebuilding my portfolio as a 3D gallery you can walk through.
 
 <br>
