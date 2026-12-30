@@ -3,7 +3,7 @@
 I make games, AR and graphics, and I care as much about how they look as how they run.<br>
 Computer Games Technology student at [FH Wedel](https://www.fh-wedel.de/), living in Hamburg.
 
-[noahschmidt.dev](https://noahschmidt.dev) &nbsp;/&nbsp; [LinkedIn](https://www.linkedin.com/in/schmidtenoah)
+[noahschmidt.dev](https://noahschmidt.dev) &nbsp;/&nbsp; [LinkedIn](https://www.linkedin.com/in/schmidtenoah) &nbsp;/&nbsp; [Instagram](https://www.instagram.com/schmidtenoah) &nbsp;/&nbsp; [Snapchat Lenses](https://creator.snapchat.com/creator/JoUGHXw53r5x4NtEOaHXwQ)
 
 <br>
 
@@ -22,10 +22,25 @@ Three levels about guiding players without telling them where to go.
 
 <br>
 
+### Lenses
+
+Made in Lens Studio, playable on Snapchat.
+
+**[Across the Lava](https://www.snapchat.com/lens/c2b2ff2b5f6b4762948d7f16c577e98c)** &nbsp; <sub>Game</sub><br>
+Jump from stone to stone through the Greek underworld before yours sinks. Two dimensions, one accessible with Lens+ content, and various cosmetics to unlock.
+
+**[Across the Ice](https://www.snapchat.com/lens/25134db5a5fa4c6391a2b84273bf4d3a)** &nbsp; <sub>Game</sub><br>
+The winter version. Same controls, with a small village and northern lights. No cosmetics, no dimensions, keeping it light.
+
+**[Good Skin Day](https://www.snapchat.com/lens/ea7cca67e0ee45a9901d295deb310aad)** &nbsp; <sub>Face filter</sub><br>
+Clear skin, a bit of glow and pink lips. Traces eyebrow shape and color and enhances them naturally.
+
+<br>
+
 ### Now
 
-Building small games and face filters in Lens Studio. The current one is **[Across the Lava](https://www.snapchat.com/lens/c2b2ff2b5f6b4762948d7f16c577e98c?utm=qr)**.<br>
-Currently rebuilding my portfolio as a 3D gallery you can walk through.
+Rebuilding my portfolio as a 3D gallery you can walk through.<br>
+Making more lenses, and just getting started on [Instagram](https://www.instagram.com/schmidtenoah).
 
 <br>
 
